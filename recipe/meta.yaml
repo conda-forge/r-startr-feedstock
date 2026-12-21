@@ -3,7 +3,7 @@
 
 package:
   name: r-startr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ae90eaf90954f47a96c503f18475fc89e9de195ecce574446d7d4c5035284628
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
